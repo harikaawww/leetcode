@@ -35,6 +35,7 @@ All solved leetcode solutions everyday!!
 | [1882-process-tasks-using-servers](https://github.com/harikaawww/leetcode/tree/master/1882-process-tasks-using-servers) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/harikaawww/leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2029-stone-game-ix](https://github.com/harikaawww/leetcode/tree/master/2029-stone-game-ix) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/harikaawww/leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/harikaawww/leetcode/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/harikaawww/leetcode/tree/master/2097-valid-arrangement-of-pairs) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/harikaawww/leetcode/tree/master/2213-longest-substring-of-one-repeating-character) |
@@ -322,6 +323,7 @@ All solved leetcode solutions everyday!!
 | [1563-stone-game-v](https://github.com/harikaawww/leetcode/tree/master/1563-stone-game-v) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/harikaawww/leetcode/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [1872-stone-game-viii](https://github.com/harikaawww/leetcode/tree/master/1872-stone-game-viii) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/harikaawww/leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/harikaawww/leetcode/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/harikaawww/leetcode/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/harikaawww/leetcode/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
@@ -510,6 +512,7 @@ All solved leetcode solutions everyday!!
 | [1254-number-of-closed-islands](https://github.com/harikaawww/leetcode/tree/master/1254-number-of-closed-islands) |
 | [1260-shift-2d-grid](https://github.com/harikaawww/leetcode/tree/master/1260-shift-2d-grid) |
 | [1267-count-servers-that-communicate](https://github.com/harikaawww/leetcode/tree/master/1267-count-servers-that-communicate) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/harikaawww/leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/harikaawww/leetcode/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/harikaawww/leetcode/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/harikaawww/leetcode/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
